@@ -1,0 +1,213 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f3f4fb;
+    color: #26324b;
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #202b59, #6554c0);
+    color: white;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(32, 43, 89, 0.2);
+}
+
+header h1 {
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #dedfff;
+    font-size: 14px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 25px rgba(40, 50, 90, 0.07);
+    border: 1px solid #ececf5;
+    transition: 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 8px 30px rgba(40, 50, 90, 0.12);
+}
+
+.card h2 {
+    color: #303b70;
+    font-size: 20px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #eeeefa;
+}
+
+/* FORM */
+form {
+    margin-top: 12px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 5px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #444e70;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px 14px;
+    margin: 5px 0 12px;
+    border: 1px solid #dcdfee;
+    border-radius: 9px;
+    background: #fafaff;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #6554c0;
+    box-shadow: 0 0 0 3px rgba(101, 84, 192, 0.12);
+    background: white;
+}
+
+/* BUTTON */
+button, .btn {
+    background: linear-gradient(135deg, #6554c0, #493a9b);
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(101, 84, 192, 0.25);
+}
+
+.btn-danger {
+    background: #ef5350;
+}
+
+.btn-danger:hover {
+    background: #d93636;
+}
+
+.btn-success {
+    background: #16a879;
+}
+
+.btn-success:hover {
+    background: #10865f;
+}
+
+/* TABLE */
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    white-space: nowrap;
+}
+
+th {
+    background: #eeeafd;
+    color: #44378e;
+    padding: 14px 12px;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #eeeeF5;
+    font-size: 12px;
+}
+
+tr:hover td {
+    background: #f8f7ff;
+}
+
+td strong {
+    color: #15976d;
+    font-weight: 700;
+}
+
+/* DELETE BUTTON FORM */
+td form {
+    margin: 0;
+}
+
+td button {
+    padding: 8px 12px;
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 21px;
+    }
+
+    .container {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    .card {
+        padding: 17px;
+    }
+
+    .card h2 {
+        font-size: 17px;
+    }
+
+    button, .btn {
+        max-width: 100%;
+    }
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #888da5;
+    font-size: 12px;
+}
