@@ -1,286 +1,71 @@
 
-# 🖥️ SISTEM INFORMASI MANAJEMEN
-## PayrollPro X & Kasir Minimarket
+# 🛒 Kasir Minimarket (POS & Manajemen Stok)
 
-Aplikasi Sistem Informasi Manajemen berbasis web yang menggabungkan dua sistem utama, yaitu **PayrollPro X (Sistem Informasi Penggajian)** dan **Kasir Minimarket (Point of Sale & Manajemen Stok)**.
+Aplikasi Kasir Minimarket merupakan sistem informasi berbasis web yang digunakan untuk membantu pengelolaan stok barang dan transaksi penjualan pada minimarket.
 
-Proyek ini dikembangkan menggunakan PHP, MySQL/MariaDB, MySQLi, JavaScript, HTML, dan Tailwind CSS untuk membantu pengelolaan administrasi penggajian karyawan serta aktivitas penjualan dan persediaan barang minimarket.
+Aplikasi ini dikembangkan menggunakan PHP, MySQLi, JavaScript, dan Tailwind CSS. Sistem dirancang agar proses pencatatan barang, pengelolaan persediaan, serta transaksi pembayaran dapat dilakukan dengan lebih mudah, cepat, dan terorganisir.
 
----
+## ✨ Fitur Utama
 
-# 📌 DAFTAR ISI
-
-1. Deskripsi Proyek
-2. Teknologi yang Digunakan
-3. Modul PayrollPro X
-4. Modul Kasir Minimarket
-5. Struktur Folder Proyek
-6. Persiapan Database
-7. Instalasi dan Konfigurasi
-8. Keamanan Sistem
-9. Tujuan Pengembangan
-
----
-
-# 1. DESKRIPSI PROYEK
-
-Sistem Informasi Manajemen ini merupakan aplikasi berbasis web yang memiliki dua modul utama:
-
-### A. PayrollPro X – Sistem Informasi Penggajian
-
-Digunakan untuk mengelola data karyawan, memproses penggajian bulanan, menghitung gaji bersih, mencetak slip gaji, serta membuat laporan penggajian.
-
-### B. Kasir Minimarket – POS & Manajemen Stok
-
-Digunakan untuk mengelola data barang, memantau persediaan, melakukan transaksi penjualan, menghitung pembayaran dan kembalian, serta mencetak struk transaksi.
-
-Kedua modul memiliki fungsi yang berbeda, tetapi sama-sama bertujuan membantu proses administrasi dan pengelolaan data agar lebih efektif, cepat, dan terstruktur.
-
----
-
-# 2. TEKNOLOGI YANG DIGUNAKAN
-
-| Teknologi | Fungsi |
-|---|---|
-| PHP | Bahasa pemrograman backend |
-| MySQL / MariaDB | Penyimpanan database |
-| MySQLi | Koneksi PHP dengan database |
-| HTML | Struktur halaman web |
-| CSS | Pengaturan tampilan |
-| JavaScript | Interaksi dan perhitungan otomatis |
-| Tailwind CSS | Desain antarmuka |
-| XAMPP | Web server lokal |
-| Visual Studio Code | Editor kode program |
-
----
-
-# 3. MODUL PAYROLLPRO X
-## Sistem Informasi Penggajian
-
-PayrollPro X merupakan aplikasi penggajian yang membantu pengelolaan data karyawan dan transaksi pembayaran gaji secara terstruktur.
-
-### Fitur Utama
-
-#### 3.1 Dashboard Statistik
-- Menampilkan total karyawan.
-- Menampilkan jumlah transaksi slip gaji.
-- Menampilkan total gaji bersih yang telah disalurkan.
-- Menampilkan grafik akumulasi penerimaan gaji per karyawan.
-
-#### 3.2 Manajemen Karyawan
-- Menambahkan data karyawan.
-- Mengelola nama dan jabatan.
-- Mengatur gaji pokok dan tunjangan.
-- Melihat status penggajian berdasarkan periode terakhir.
-- Menghapus data karyawan dengan perlindungan riwayat transaksi.
-
-#### 3.3 Proses Penggajian
-- Menghitung estimasi gaji bersih secara real-time.
-- Memvalidasi input angka, tanggal, dan potongan.
-- Mencegah potongan melebihi total pendapatan.
-- Mencegah penggajian ganda dalam bulan yang sama.
-- Membatasi pemrosesan penggajian pada bulan Desember.
-
-#### 3.4 Riwayat Penggajian
-- Menampilkan riwayat transaksi gaji.
-- Mencari berdasarkan nama karyawan.
-- Memfilter berdasarkan bulan.
-- Mereset pencarian dan filter.
-
-#### 3.5 Slip Gaji
-- Menampilkan nomor referensi transaksi.
-- Menampilkan rincian gaji dan potongan.
-- Menampilkan total gaji bersih.
-- Mendukung cetak langsung dan penyimpanan PDF.
-
-#### 3.6 Export Laporan
-- Mengekspor laporan ke format CSV.
-- Mendukung laporan berdasarkan bulan.
-- Mendukung ekspor seluruh periode.
-- Menggunakan UTF-8 BOM agar kompatibel dengan Microsoft Excel.
-
-#### 3.7 Dark Mode
-- Menyediakan tema terang dan gelap.
-- Menyimpan pilihan tema menggunakan localStorage.
-
-### Rumus Perhitungan Gaji
-
-```text
-Gaji Bersih = Gaji Pokok + Tunjangan - Potongan
-```
-
-Contoh:
-
-```text
-Gaji Pokok  : Rp3.000.000
-Tunjangan   : Rp500.000
-Potongan    : Rp200.000
--------------------------
-Gaji Bersih : Rp3.300.000
-```
-
-### Struktur File PayrollPro X
-
-```text
-payrollpro-x/
-├── index.php
-├── koneksi.php
-├── proses_gaji.php
-├── slip_gaji.php
-├── export_gaji.php
-├── hapus_karyawan.php
-├── tambah_karyawan.php
-├── edit_karyawan.php
-├── hapus_gaji.php
-├── style.css
-└── README.md
-```
-
-*Catatan: File pendukung menyesuaikan fitur yang digunakan dalam aplikasi.*
-
----
-
-# 4. MODUL KASIR MINIMARKET
-## Point of Sale (POS) & Manajemen Stok
-
-Kasir Minimarket merupakan aplikasi yang digunakan untuk mengelola persediaan barang dan memproses transaksi penjualan secara digital.
-
-### Fitur Utama
-
-#### 4.1 Dashboard Inventaris
-- Menampilkan total jenis barang.
+### 1. Dashboard Inventaris
+- Menampilkan jumlah seluruh jenis barang.
 - Menampilkan jumlah barang dengan stok menipis.
-- Menampilkan estimasi nilai keseluruhan stok.
-- Menampilkan daftar barang.
-- Menampilkan status stok Aman, Menipis, dan Habis.
-- Menyediakan pencarian berdasarkan kode atau nama barang.
+- Menampilkan estimasi nilai keseluruhan stok barang.
+- Menampilkan daftar barang beserta informasi harga dan stok.
+- Memberikan status stok Aman, Menipis, dan Habis.
+- Menyediakan fitur pencarian barang berdasarkan kode atau nama barang.
 
-#### 4.2 Tambah Barang
-- Menambahkan barang baru.
+### 2. Tambah Barang
+- Menambahkan barang baru ke dalam sistem.
 - Menginput kode dan nama barang.
-- Mengatur harga dan jumlah stok.
-- Memvalidasi data barang.
-- Mencegah kode barang duplikat.
+- Menginput harga dan jumlah stok.
+- Melakukan validasi data sebelum disimpan.
+- Mencegah penggunaan kode barang yang sama.
 
-#### 4.3 Transaksi Kasir (POS)
-- Menambahkan beberapa barang ke keranjang.
-- Memeriksa ketersediaan stok.
+### 3. Transaksi Kasir (Point of Sale)
+- Memilih beberapa barang untuk dimasukkan ke keranjang.
+- Mengatur jumlah barang yang dibeli.
+- Memeriksa ketersediaan stok secara otomatis.
 - Menghitung subtotal dan total pembayaran.
 - Menghitung uang kembalian secara otomatis.
 - Menyimpan transaksi ke database.
-- Mengurangi stok setelah transaksi berhasil.
-- Menampilkan struk yang siap dicetak.
+- Mengurangi stok barang setelah transaksi berhasil.
+- Menampilkan struk pembayaran yang dapat dicetak.
 
-#### 4.4 Pengelolaan Transaksi
-- Menyimpan data transaksi penjualan.
-- Menyimpan rincian barang yang terjual.
-- Menggunakan database transaction.
-- Menggunakan BEGIN, COMMIT, dan ROLLBACK untuk menjaga konsistensi data.
+## 🛠️ Teknologi yang Digunakan
 
-### Status Persediaan Barang
-
-| Status | Kondisi |
+| Teknologi | Keterangan |
 |---|---|
-| Aman | Stok lebih dari 5 |
-| Menipis | Stok 1 sampai 5 |
-| Habis | Stok 0 |
+| PHP | Bahasa pemrograman backend |
+| MySQL | Database penyimpanan data |
+| MySQLi | Penghubung PHP dengan database |
+| HTML | Struktur halaman web |
+| Tailwind CSS | Desain dan tampilan aplikasi |
+| JavaScript | Interaksi dan perhitungan transaksi |
+| XAMPP | Web server lokal |
+| Visual Studio Code | Editor kode program |
 
-### Struktur File Kasir Minimarket
+## 📁 Struktur Folder
 
 ```text
 kasir-minimarket/
+│
 ├── koneksi.php
+│
 ├── index.php
+│
 ├── tambah_barang.php
+│
 ├── transaksi.php
-└── README.md
-```
-
----
-
-# 5. STRUKTUR FOLDER PROYEK GABUNGAN
-
-Jika kedua aplikasi disimpan dalam satu folder utama, struktur yang disarankan adalah:
-
-```text
-sistem-informasi-manajemen/
-│
-├── PayrollPro-X/
-│   ├── index.php
-│   ├── koneksi.php
-│   ├── proses_gaji.php
-│   ├── slip_gaji.php
-│   ├── export_gaji.php
-│   ├── hapus_karyawan.php
-│   ├── tambah_karyawan.php
-│   ├── edit_karyawan.php
-│   ├── hapus_gaji.php
-│   └── style.css
-│
-├── Kasir-Minimarket/
-│   ├── index.php
-│   ├── koneksi.php
-│   ├── tambah_barang.php
-│   └── transaksi.php
 │
 └── README.md
 ```
 
-**Catatan:** Kedua aplikasi menggunakan database dan file koneksi masing-masing sehingga tidak saling mengganggu.
+## 🗄️ Persiapan Database
 
----
+Sebelum menjalankan aplikasi, buat database dengan nama `db_minimarket`.
 
-# 6. PERSIAPAN DATABASE
-
-Proyek ini menggunakan dua database yang terpisah.
-
-## A. Database PayrollPro X
-
-Nama database:
-
-```sql
-CREATE DATABASE IF NOT EXISTS db_penggajian
-CHARACTER SET utf8mb4
-COLLATE utf8mb4_unicode_ci;
-
-USE db_penggajian;
-```
-
-### Tabel Karyawan
-
-```sql
-CREATE TABLE karyawan (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    nama VARCHAR(120) NOT NULL,
-    jabatan VARCHAR(100) NOT NULL,
-    gaji_pokok DECIMAL(15,2) NOT NULL DEFAULT 0.00,
-    tunjangan DECIMAL(15,2) NOT NULL DEFAULT 0.00
-) ENGINE=InnoDB;
-```
-
-### Tabel Penggajian
-
-```sql
-CREATE TABLE penggajian (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    karyawan_id INT NOT NULL,
-    tanggal DATE NOT NULL,
-    gaji_pokok DECIMAL(15,2) NOT NULL DEFAULT 0.00,
-    tunjangan DECIMAL(15,2) NOT NULL DEFAULT 0.00,
-    potongan DECIMAL(15,2) NOT NULL DEFAULT 0.00,
-    gaji_bersih DECIMAL(15,2) NOT NULL DEFAULT 0.00,
-
-    CONSTRAINT fk_penggajian_karyawan
-    FOREIGN KEY (karyawan_id)
-    REFERENCES karyawan(id)
-    ON DELETE RESTRICT
-    ON UPDATE CASCADE
-) ENGINE=InnoDB;
-```
-
-## B. Database Kasir Minimarket
-
-Nama database:
+### 1. Membuat Database
 
 ```sql
 CREATE DATABASE IF NOT EXISTS db_minimarket
@@ -290,7 +75,7 @@ COLLATE utf8mb4_unicode_ci;
 USE db_minimarket;
 ```
 
-### Tabel Barang
+### 2. Membuat Tabel Barang
 
 ```sql
 CREATE TABLE barang (
@@ -302,7 +87,7 @@ CREATE TABLE barang (
 );
 ```
 
-### Tabel Penjualan
+### 3. Membuat Tabel Penjualan
 
 ```sql
 CREATE TABLE penjualan (
@@ -314,7 +99,7 @@ CREATE TABLE penjualan (
 );
 ```
 
-### Tabel Detail Penjualan
+### 4. Membuat Tabel Detail Penjualan
 
 ```sql
 CREATE TABLE detail_penjualan (
@@ -336,64 +121,49 @@ CREATE TABLE detail_penjualan (
 );
 ```
 
----
+## 🚀 Cara Instalasi dan Menjalankan Aplikasi
 
-# 7. INSTALASI DAN KONFIGURASI
-
-### 7.1 Persiapan Sistem
+### 1. Persiapan Aplikasi
 
 Pastikan perangkat sudah memiliki:
 - XAMPP atau Laragon.
 - PHP versi 7.4 atau 8.x.
 - MySQL atau MariaDB.
 - Visual Studio Code.
-- Browser.
+- Web Browser.
 
-### 7.2 Menempatkan Folder Proyek
+### 2. Menempatkan Folder Proyek
 
-Simpan folder utama ke dalam direktori:
+Simpan folder proyek ke dalam direktori:
 
 ```text
-C:\xampp\htdocs\sistem-informasi-manajemen
+C:\xampp\htdocs\kasir-minimarket
 ```
 
-### 7.3 Membuka Proyek di VS Code
+### 3. Membuka Proyek di VS Code
 
-1. Buka Visual Studio Code.
-2. Pilih File.
-3. Klik Open Folder.
-4. Pilih folder sistem-informasi-manajemen.
+- Jalankan Visual Studio Code.
+- Pilih menu File.
+- Klik Open Folder.
+- Pilih folder `kasir-minimarket`.
 
-### 7.4 Mengaktifkan XAMPP
+### 4. Mengaktifkan XAMPP
 
-Jalankan XAMPP Control Panel, kemudian aktifkan:
+Buka XAMPP Control Panel, kemudian aktifkan:
+
 - Apache
 - MySQL
 
-### 7.5 Membuat Database
+### 5. Membuat Database
 
-Buka browser:
+- Buka browser.
+- Masuk ke `http://localhost/phpmyadmin`.
+- Buat database `db_minimarket`.
+- Jalankan seluruh query SQL pada bagian persiapan database.
 
-```text
-http://localhost/phpmyadmin
-```
+### 6. Mengatur Koneksi Database
 
-Buat database `db_penggajian` dan `db_minimarket`, kemudian jalankan query SQL masing-masing.
-
-### 7.6 Konfigurasi Koneksi PayrollPro X
-
-Pada file `PayrollPro-X/koneksi.php`:
-
-```php
-$host = "localhost";
-$user = "root";
-$pass = "";
-$db   = "db_penggajian";
-```
-
-### 7.7 Konfigurasi Koneksi Kasir Minimarket
-
-Pada file `Kasir-Minimarket/koneksi.php`:
+Buka file `koneksi.php`, kemudian sesuaikan konfigurasi database:
 
 ```php
 $host = "localhost";
@@ -402,67 +172,71 @@ $pass = "";
 $db   = "db_minimarket";
 ```
 
-### 7.8 Menjalankan Aplikasi
+Pastikan konfigurasi tersebut sesuai dengan pengaturan MySQL di komputer.
 
-**PayrollPro X:**
+### 7. Menjalankan Aplikasi
 
-```text
-http://localhost/sistem-informasi-manajemen/PayrollPro-X/index.php
-```
-
-**Kasir Minimarket:**
+Buka browser dan masukkan alamat berikut:
 
 ```text
-http://localhost/sistem-informasi-manajemen/Kasir-Minimarket/index.php
+http://localhost/kasir-minimarket/index.php
 ```
 
----
+Aplikasi Kasir Minimarket siap digunakan.
 
-# 8. KEAMANAN SISTEM
+## 💰 Alur Transaksi Penjualan
 
-Beberapa penerapan keamanan yang digunakan dalam pengembangan aplikasi:
+1. Kasir membuka halaman transaksi.
+2. Kasir memilih barang yang akan dibeli.
+3. Barang dimasukkan ke keranjang belanja.
+4. Sistem menghitung total pembayaran secara otomatis.
+5. Kasir memasukkan jumlah uang pembayaran.
+6. Sistem menghitung uang kembalian.
+7. Transaksi disimpan ke database.
+8. Stok barang otomatis dikurangi.
+9. Struk transaksi ditampilkan dan dapat dicetak.
 
-### PayrollPro X
-- Validasi data karyawan dan transaksi.
-- Mencegah penggajian ganda.
-- Memvalidasi jumlah potongan.
-- Menggunakan prepared statement.
-- Melindungi riwayat transaksi melalui foreign key.
-- Melakukan escape pada output untuk membantu mencegah XSS.
+## 📊 Status Persediaan Barang
 
-### Kasir Minimarket
-- Validasi data barang.
-- Mencegah kode barang duplikat.
-- Memeriksa ketersediaan stok.
-- Menggunakan database transaction.
-- Menggunakan prepared statement.
-- Memastikan proses transaksi menjaga konsistensi data.
+Sistem menggunakan tiga kategori status stok:
 
----
-
-# 9. TUJUAN PENGEMBANGAN
-
-Pengembangan kedua aplikasi ini bertujuan untuk mempermudah kegiatan administrasi dan operasional melalui pemanfaatan teknologi informasi.
-
-PayrollPro X membantu pengelolaan data karyawan dan penggajian, sedangkan Kasir Minimarket membantu pengelolaan persediaan serta transaksi penjualan.
-
-Dengan adanya kedua sistem ini, proses pengolahan data diharapkan menjadi lebih efektif, terstruktur, akurat, dan mudah digunakan.
-
----
-
-# INFORMASI PROYEK
-
-| Keterangan | Informasi |
+| Status | Kondisi |
 |---|---|
-| Nama Proyek | Sistem Informasi Manajemen |
-| Modul 1 | PayrollPro X |
-| Modul 2 | Kasir Minimarket |
-| Jenis Aplikasi | Web Application |
-| Backend | PHP |
-| Database | MySQL / MariaDB |
-| Frontend | HTML, CSS, JavaScript |
-| Framework CSS | Tailwind CSS |
-| Editor | Visual Studio Code |
-| Web Server | Apache (XAMPP) |
+| Aman | Stok lebih dari 5 |
+| Menipis | Stok 1 sampai 5 |
+| Habis | Stok 0 |
+
+## 🔐 Keamanan dan Validasi Sistem
+
+- Melakukan validasi input sebelum data disimpan.
+- Mencegah kode barang duplikat.
+- Memeriksa ketersediaan stok sebelum transaksi.
+- Menggunakan database transaction (BEGIN, COMMIT, ROLLBACK).
+- Memastikan transaksi gagal tidak menyebabkan pengurangan stok yang tidak sesuai.
+- Menggunakan prepared statement untuk query yang menerima input pengguna.
+
+## 🔌 Rekomendasi Ekstensi VS Code
+
+Untuk mempermudah proses pengembangan aplikasi, beberapa ekstensi yang dapat digunakan:
+
+1. **PHP Intelephense** – Membantu penulisan dan pemeriksaan kode PHP.
+2. **MySQL** – Membantu mengelola database.
+3. **Tailwind CSS IntelliSense** – Memberikan bantuan autocomplete kelas Tailwind CSS.
+4. **Prettier** – Membantu merapikan format kode.
+5. **Auto Rename Tag** – Mempermudah pengeditan tag HTML.
+
+## 🎯 Tujuan Pengembangan
+
+Aplikasi Kasir Minimarket dikembangkan untuk membantu proses pengelolaan barang dan transaksi penjualan agar lebih efektif dan efisien.
+
+Dengan adanya sistem ini, pengelola minimarket dapat mengetahui jumlah persediaan barang, memantau kondisi stok, melakukan transaksi penjualan, serta menyimpan data transaksi secara terstruktur.
 
 ---
+
+**Nama Proyek:** Kasir Minimarket  
+**Kategori:** Point of Sale (POS) dan Manajemen Stok  
+**Platform:** Web Application  
+**Backend:** PHP  
+**Database:** MySQL / MariaDB  
+**Frontend:** HTML, JavaScript, Tailwind CSS  
+**Editor:** Visual Studio Code
